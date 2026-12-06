@@ -1,3 +1,9 @@
+## [4.0.12](https://github.com/oclif/plugin-which/compare/4.0.11...4.0.12) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 6.0.6 to 6.0.10 ([#1128](https://github.com/oclif/plugin-which/issues/1128)) ([1f8660e](https://github.com/oclif/plugin-which/commit/1f8660ed2880dfc3acb93c7006ce38b64ebea726))
+
 ## [4.0.11](https://github.com/oclif/plugin-which/compare/4.0.10...4.0.11) (2026-11-15)
 
 ### Bug Fixes
