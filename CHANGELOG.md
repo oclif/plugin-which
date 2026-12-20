@@ -1,3 +1,9 @@
+## [4.0.16](https://github.com/oclif/plugin-which/compare/4.0.15...4.0.16) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.17 to 5.1.18 ([#1133](https://github.com/oclif/plugin-which/issues/1133)) ([149f428](https://github.com/oclif/plugin-which/commit/149f428587ad9e52a4681639223cffb2bee54c17))
+
 ## [4.0.15](https://github.com/oclif/plugin-which/compare/4.0.14...4.0.15) (2026-12-20)
 
 ### Bug Fixes
