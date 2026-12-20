@@ -1,3 +1,9 @@
+## [4.0.15](https://github.com/oclif/plugin-which/compare/4.0.14...4.0.15) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([#1136](https://github.com/oclif/plugin-which/issues/1136)) ([6f40d5a](https://github.com/oclif/plugin-which/commit/6f40d5a4156de96199f7f0782242a5820b37d89f))
+
 ## [4.0.14](https://github.com/oclif/plugin-which/compare/4.0.13...4.0.14) (2026-12-13)
 
 ### Bug Fixes
