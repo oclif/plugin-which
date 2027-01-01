@@ -1,3 +1,9 @@
+## [4.0.19](https://github.com/oclif/plugin-which/compare/4.0.18...4.0.19) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([#1140](https://github.com/oclif/plugin-which/issues/1140)) ([f67a4f0](https://github.com/oclif/plugin-which/commit/f67a4f06442be6b764605182e497460889054fd1))
+
 ## [4.0.18](https://github.com/oclif/plugin-which/compare/4.0.17...4.0.18) (2027-01-01)
 
 ### Bug Fixes
